@@ -32,4 +32,3 @@ print(not retired)
 # Operators Precedence
 print(3 + 2 * 5) # 13
 print((3 + 2) * 5) # 25
-  
