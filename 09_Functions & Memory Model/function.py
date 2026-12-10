@@ -11,7 +11,7 @@ def make_tea():
     print("Take 2 spoons of sugar")
     print("Take 2 spoons of tea")
 
-# make_tea()
+make_tea()
 
 # Parameters VS Arguments
 
@@ -24,8 +24,8 @@ def make_tea():
 def greet(name="Monu"):
     print(f"Hello {name}")
 
-# greet("Indresh")
-# greet()
+greet("Indresh")
+greet()
 
 
 # ...Returning Values with return...
@@ -34,8 +34,8 @@ def calculate_area(length, width):
     area = length * width
     return area
 
-# result = calculate_area(10, 20)
-# print(result)
+result = calculate_area(10, 20)
+print(result)
 
 
 #...Function Execution flow & scope...
