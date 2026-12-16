@@ -3,6 +3,14 @@
 # Uses an accumulator to store the intermediate result.
 # Available in the functools module.
 
+# Syntax: reduce(function, iterable, initializer)
+
+# - function: combines two values.
+# - iterable: collection to process.
+# - initializer: optional starting value.
+# - without an initializer, the first element becomes the accumulator.
+# - returns a single result.
+
 from functools import reduce
 
 nums = [1, 2, 3, 4, 5]
@@ -14,7 +22,7 @@ def multiply(acc, item):
 result = reduce(multiply, nums)
 print(result)
 
-#......
+# The initializer argument..
 
 nums1 = [1, 2, 3]
 
